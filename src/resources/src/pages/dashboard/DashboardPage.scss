@@ -1,0 +1,113 @@
+.task-overview-page {
+  --to-purple: #a83bd4;
+  --to-purple-soft: #f8eaff;
+  --to-green: #15934f;
+  --to-green-soft: #dff8eb;
+  --to-orange: #e77925;
+  --to-orange-soft: #fff0df;
+  --to-red: #d83d3d;
+  --to-red-soft: #ffe5e5;
+  --to-border: #e9e9ec;
+  --to-muted: #858585;
+
+  .to-card {
+    background: #fff;
+    border: 1px solid var(--to-border);
+    border-radius: 13px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.09);
+  }
+  .to-title { font-size: 29px; font-weight: 700; color: #29313b; letter-spacing: -0.6px; }
+  .to-subtitle { color: var(--to-muted); font-size: 14px; }
+  .to-icon-purple { color: #9860c1; }
+
+  .to-add-btn {
+    background: linear-gradient(110deg, #d943e8, #9425ed);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(155, 45, 220, 0.15);
+  }
+  .to-add-btn:hover { color: #fff; opacity: 0.92; }
+
+  .to-summary { min-height: 83px; padding: 15px 16px; display: flex; align-items: center; gap: 13px; }
+  .to-summary-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
+  }
+  .to-summary-num { font-size: 22px; font-weight: 700; line-height: 25px; }
+  .to-summary-label { color: #777; font-size: 10px; margin-top: 3px; }
+  .tone-purple { color: var(--to-purple); background: var(--to-purple-soft); }
+  .tone-green { color: var(--to-green); background: var(--to-green-soft); }
+  .tone-orange { color: var(--to-orange); background: var(--to-orange-soft); }
+  .tone-red { color: var(--to-red); background: var(--to-red-soft); }
+  .tone-purple-text { color: var(--to-purple); }
+  .tone-green-text { color: var(--to-green); }
+  .tone-orange-text { color: var(--to-orange); }
+  .tone-red-text { color: var(--to-red); }
+
+  .to-filter-btn {
+    border: 1px solid transparent; background: transparent; color: #555;
+    padding: 7px 13px; border-radius: 9px; font-size: 12px;
+  }
+  .to-filter-btn.active {
+    border-color: #8d52a8; color: #8b43a9; background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .to-stat-box {
+    min-height: 69px; border: 1px solid #ededed; border-radius: 12px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.07); display: flex; align-items: center;
+    padding: 10px 13px; gap: 10px;
+  }
+  .to-stat-icon {
+    width: 27px; height: 27px; border-radius: 6px; display: flex;
+    align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0;
+  }
+  .to-stat-num { font-size: 19px; font-weight: 700; line-height: 22px; }
+  .to-stat-label { font-size: 10px; color: #777; margin-top: 2px; }
+
+  .to-progress { height: 12px; background: #f0e8f5; border-radius: 20px; overflow: hidden; }
+  .to-progress .progress-bar { background: linear-gradient(90deg, #dc49df, #9728ee); border-radius: 20px; }
+  .to-progress-count { background: #f7eaff; color: #9251af; padding: 4px 9px; border-radius: 15px; font-size: 12px; }
+  .to-progress-dot { height: 12px; width: 12px; border-radius: 50%; background: #b14bd9; display: inline-block; margin-right: 7px; }
+
+  .to-badge-low { background: #dff8eb; color: #278957; }
+  .to-badge-medium { background: #fff0df; color: #dc792a; }
+  .to-badge-high { background: #ffe5e5; color: #ce3838; }
+  .to-badge-done { background: #dff8eb; color: #278957; border-radius: 8px; padding: 5px 10px; font-size: 11px; }
+  .to-badge-progress { background: #f8eaff; color: #9251af; border-radius: 8px; padding: 5px 10px; font-size: 11px; }
+}
+
+.form-check {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+.form-check-input.task-radio {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 14px !important;
+    height: 14px !important;
+    min-width: 10px;
+    min-height: 10px;
+    padding: 0;
+    margin: 2px 5px 0 0 !important;
+    border: 1px solid #adb5bd;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.form-check-input.task-radio:checked {
+    background-color: #a83bd4;
+    border-color: #a83bd4;
+    box-shadow: inset 0 0 0 2px #fff;
+}
+
+.form-check-label {
+    font-size: 14px !important;
+    cursor: pointer;
+}
